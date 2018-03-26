@@ -9,4 +9,8 @@
 
 ## Picture
 - bgroung1.jpg //Background image
-- plane1.jpg //Airplane's image 
+- plane1.png //Airplane's image 
+
+## Audio
+- Accelerate.mp3
+- explosion.mp3

@@ -11,4 +11,4 @@ I have changed this.canvas.gravity from 0.05 to 1 to make the object levitate fa
 I have added this.hitTop function which will stop the object from going past the top part of the screen. This with making sure that if the this.y is less than or equal to rockTop variable, which is 0, the this.y value will be equal to rockTop and this.gravitySpeed will equal to 0.
 
 ### Separated Javascript code into an external Javascript file
-This is by putting all the Javascript code into Javascript and adding the source into the Javascript file.
+This is by putting all the Javascript code into Javascript and adding src = "game.js" into the script lines of html.

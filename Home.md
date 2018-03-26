@@ -7,9 +7,9 @@ The original source file was taken from [W3Schools](https://www.w3schools.com/gr
 The team of students aim to add/make at least 10 features/improvements to the HTML 5 game written with javascript<br/><br/>
 
 # Table of contents
-[Team & Title details](https://github.com/QinusAxia/DevelopmentProject/wiki/Team-and-Title-Details) <br/>
-[Gameplay](https://github.com/QinusAxia/DevelopmentProject/wiki/Gameplay) <br/>
-[Functional Issues Bugs](https://github.com/QinusAxia/DevelopmentProject/wiki/Functional-Issues-Bugs) <br/>
-[Fixes](https://github.com/QinusAxia/DevelopmentProject/wiki/Fixes) <br/>
-[Additional features Implemented](https://github.com/QinusAxia/DevelopmentProject/wiki/Additional-features-Implemented) <br/>
+[Team & Title details](https://github.com/QinusAxia/DevelopmentProject/wiki/Team-and-Title-Details) <br/><br/>
+[Gameplay](https://github.com/QinusAxia/DevelopmentProject/wiki/Gameplay) <br/><br/>
+[Functional Issues Bugs](https://github.com/QinusAxia/DevelopmentProject/wiki/Functional-Issues-Bugs) <br/><br/>
+[Fixes](https://github.com/QinusAxia/DevelopmentProject/wiki/Fixes) <br/><br/>
+[Additional features Implemented](https://github.com/QinusAxia/DevelopmentProject/wiki/Additional-features-Implemented) <br/><br/>
 

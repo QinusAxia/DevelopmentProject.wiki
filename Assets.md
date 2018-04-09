@@ -7,9 +7,11 @@
 ## CSS
 - default.css
 
-## Picture
+## Images
 - bgroung1.jpg //Background image
 - plane1.png //Airplane's image 
+- mute.png
+- unmute.png
 
 ## Audio
 - Accelerate.mp3
